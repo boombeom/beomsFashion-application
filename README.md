@@ -1,5 +1,5 @@
 # 김선범 #32230716
-나의 스마트 옷장 (My Smart Closet)
+나의 스마트 옷장 (core me)
 AI 코디 추천 및 가상 피팅 시뮬레이션을 지원하는 옷장 관리 콘솔 애플리케이션 (Java Prototype)
 
 1. 프로젝트 개요 (Overview)
@@ -7,7 +7,7 @@ AI 코디 추천 및 가상 피팅 시뮬레이션을 지원하는 옷장 관리
 추후 모바일 환경(Flutter + Python AI 서버)으로 확장하기 위한 사전 프로토타입 성격을 가지며, 실제 AI API 연동을 대비하여 데이터 관리 로직과 AI 추천/분석 로직(Mocking)을 완벽히 분리하여 설계하는 것을 목표로 합니다.
 
 2. 주요 기능 (Key Features)
-의류 데이터 관리 (CRUD)
+의류 데이터 관리 
 
 상의, 하의, 아우터 등 종류별 옷 등록 및 조회
 
@@ -49,7 +49,7 @@ Language: Java (JDK 17 이상 권장)
 
 Version Control & Docs: GitHub (Git, README.md, Issues/Projects를 활용한 일정 관리)
 
-IDE: IntelliJ IDEA (또는 Eclipse)
+IDE: eclipse
 
 5. 개발 및 테스트 일정 (Milestones)
 Phase 1 (설계 및 세팅): 요구사항 명세, GitHub 저장소 생성 및 README 작성, 기본 클래스 틀(Skeleton Code) 작성
